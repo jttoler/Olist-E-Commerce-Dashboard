@@ -1,0 +1,4 @@
+buyer_segment,customer_count,customer_share_pct,total_revenue,revenue_share_pct,avg_ltv
+"1. One-Time Buyer (1 order)",90315,97.00,14512586.82,94.40,160.69
+"2. Repeat Buyer (2 orders)",2562,2.75,745294.46,4.85,290.90
+"3. Loyal Buyer (3+ orders)",227,0.24,115238.73,0.75,507.66
