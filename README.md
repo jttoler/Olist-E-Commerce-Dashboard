@@ -65,7 +65,6 @@ An end-to-end SQL and Tableau business intelligence case study analyzing ~100,00
 ## Repository Structure
 
 * `/sql` — Modular MySQL 8.0 scripts for schema setup, data validation, KPI aggregation, and window-function analysis
-* `/data_exports` — Clean, aggregated CSV outputs powering each Tableau worksheet
 * `Olist E-Commerce Dashboard.png` — High-resolution dashboard preview imageatabase setup, data checks, and metric queries
 * `/data_exports` — Aggregated CSV files used to build the Tableau charts
 * `Olist E-Commerce Dashboard.png` — Dashboard preview image
